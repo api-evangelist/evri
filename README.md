@@ -72,6 +72,10 @@ Evri is the United Kingdom's largest dedicated parcel delivery company, formerly
 
 Everything profiled for Evri is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/evri/](https://apis.io/providers/evri/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Evri API](https://apis.io/apis/evri/evri-api/) — Evri does not publish a public developer API; the site provides business portals and help centre but no machine‑readable API specification.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -90,6 +94,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.evri.com/help-and-support/help-centre)
 - [Blog](https://www.evri.com/news)
 - [Security](https://www.evri.com/cyber-security)
+- [Terms of service](https://www.evri.com/terms-of-use)
+- [Privacy policy](https://www.evri.com/privacy-policy)
 - [Status](https://www.evri.com/service-status)
 
 ## API Evangelist rating
